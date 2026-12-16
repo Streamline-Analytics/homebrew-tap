@@ -1,10 +1,10 @@
 cask "streamline-studio" do
-  version "0.5.1"
-  sha256 "672431a172c5bdc68bfd27be44a9bff8fad2b539d8423084d2b3c02d9da6d407"
+  version "0.6.2"
+  sha256 "d1786b76ef82095b28f22964b189d8ccfcfc9b3fa7f881c8a53bfcb986210e91"
 
   url "https://github.com/Streamline-Analytics/streamline-studio/releases/download/v#{version}/Streamline.Studio_#{version}_universal.dmg"
   name "Streamline Studio"
-  desc "Native 12-engine SQL Management Studio built in pure Rust"
+  desc "Native 12-engine SQL Management Studio (Fabric, SQL Server, Athena, Snowflake, Databricks, Postgres, BigQuery, DuckDB, MySQL, ClickHouse, Trino, SQLite)"
   homepage "https://www.streamlineanalytics.ai/streamline-studio"
 
   livecheck do
