@@ -1,26 +1,26 @@
 class Streamline < Formula
   desc "Pure-Rust 13-engine SQL & DAX Studio CLI & MCP Server for Streamline Studio"
   homepage "https://www.streamlineanalytics.ai/streamline-studio"
-  version "0.6.7"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Streamline-Analytics/streamline-studio/releases/download/v#{version}/streamline-cli-macos-arm64.tar.gz"
-      sha256 "deb484e619b1e100eeb0c7ce5274e2658ec0120dfc1c30705e80ce42ad85b1cf"
+      sha256 "ca02ec91d710265b01e25364f6d5bcd16071485d4fbafd283aa98ccd700e82bd"
     else
       url "https://github.com/Streamline-Analytics/streamline-studio/releases/download/v#{version}/streamline-cli-macos-x64.tar.gz"
-      sha256 "1fb2fa4d10cf34974ab926c043961363e94722671eb39795dbe7824ce1c7cbfc"
+      sha256 "eed9abcb76fb68cd64d309d085f5dac85429f1be35d4d9ea6a8ad4255983c4e4"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/Streamline-Analytics/streamline-studio/releases/download/v#{version}/streamline-cli-linux-arm64.tar.gz"
-      sha256 "86403203b642c93d83ef8d41124368225a9fd9c8b7781911b756dd4c5178a310"
+      sha256 "3152ef735df95912fd53058f687282a3d4ef3649a764ce1b32e486e074795cf6"
     else
       url "https://github.com/Streamline-Analytics/streamline-studio/releases/download/v#{version}/streamline-cli-linux-x64.tar.gz"
-      sha256 "49fc2e7c572fa3780637bd578df6ef01d8618ea7a3ea08cc7eaeae97ee84ef4c"
+      sha256 "629959aabbcf75e7d25d98e31fe0430efa19f860ba4527ac6c9945212716b0c6"
     end
   end
 
