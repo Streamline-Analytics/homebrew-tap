@@ -1,6 +1,6 @@
 cask "streamline-studio" do
-  version "1.0.0"
-  sha256 "87560eae616a27f83715fb73cf7eff4949625e6e4368df77bad8d09f50f3fc72"
+  version "1.0.1"
+  sha256 "eaa62783ed3384dae607a775e05244c5d45d1b6c28de7b4dba87dcd29ea2e1ce"
 
   url "https://github.com/Streamline-Analytics/streamline-studio/releases/download/v#{version}/Streamline.Studio_#{version}_universal.dmg"
   name "Streamline Studio"
